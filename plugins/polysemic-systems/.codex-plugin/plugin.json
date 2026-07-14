@@ -1,0 +1,29 @@
+{
+  "name": "polysemic-systems",
+  "version": "0.1.0",
+  "description": "Make Codex surface decision-changing ambiguity and ask better questions before implementation.",
+  "author": {
+    "name": "polysemic.systems",
+    "url": "https://github.com/polysemic-systems"
+  },
+  "homepage": "https://polysemic.systems/",
+  "repository": "https://github.com/polysemic-systems/polysemic-codex",
+  "license": "MIT",
+  "keywords": ["ambiguity", "clarification", "requirements", "assumptions"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Polysemic Systems",
+    "shortDescription": "Ask before ambiguity becomes implementation",
+    "longDescription": "A productive-ambiguity gate for Codex: discover facts first, expose consequential interpretations, and ask concise questions when user judgment is required.",
+    "developerName": "polysemic.systems",
+    "category": "Productivity",
+    "capabilities": ["Interactive"],
+    "websiteURL": "https://polysemic.systems/",
+    "defaultPrompt": [
+      "Find the ambiguities in this request before implementing it.",
+      "Review our current assumptions and ask what matters.",
+      "Help me turn this rough idea into a decision-ready brief."
+    ],
+    "brandColor": "#ED4D8B"
+  }
+}

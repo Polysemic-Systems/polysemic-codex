@@ -1,0 +1,20 @@
+{
+  "name": "polysemic-systems",
+  "interface": {
+    "displayName": "Polysemic Systems"
+  },
+  "plugins": [
+    {
+      "name": "polysemic-systems",
+      "source": {
+        "source": "local",
+        "path": "./plugins/polysemic-systems"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
